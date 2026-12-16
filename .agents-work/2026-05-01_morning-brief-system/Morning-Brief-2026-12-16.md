@@ -6,18 +6,18 @@
 
 ## ☀️ Weather — Los Angeles
 
-- **High:** 75.7°F
-- **Low:** 48.4°F
+- **High:** 77.0°F
+- **Low:** 48.0°F
 - **Precipitation Probability:** 0%
 
 ## 📰 Political Headlines
 
 | Title | Source | Date | URL |
 |---|---|---|---|
-| Earthquake in northwest China kills at least 62, damages thousands of houses - Reuters | Google News | 2026-12-15 | https://news.google.com/rss/articles/CBMisgFBVV95cUxNX2c5MFV1QzhIektpejJhSUhwNEdXUjdfcDJqaDNLcHZvbkNKczR1Q3hzbWRyUGI3SFM3THpsczZiamt4QXdVUGJPbXBEeUVkclBZaHFLdUJjMFR0d3BSRlItdkdHNFVjUEtUZVdCajFCbm5IMnAzV3htRVEzLVVIVGRqTVFueF9xSksyc3BJeXJIWHFYcVNDYkRNeGg5MWdiSU9jMnNrSlNjWlZSdVdWZ2F3?oc=5 |
-| Ohio reports first measles death in more than four decades - The Washington Post | The Washington Post | 2026-12-15 | https://www.washingtonpost.com/health/2026/12/14/ohio-reports-first-measles-death-more-than-four-decades/ |
-| ORCL Pares Some After-Hours Gains On Heavy Capex, Rising Debt: CFO Warns Margins Will Face Near-Term Pressure Despite Strong Demand - Yahoo Finance | Stocktwits.com | 2026-12-15 | https://stocktwits.com/news-articles/markets/equity/orcl-pares-some-after-hours-gains-on-heavy-capex-rising-debt-cfo-warns-margins-will-face-near-term-pressure-despite-strong-demand/cN5UjhWRaGG |
-| Raoni Metuktire, Indigenous leader who campaigned to save the Amazon, dies - The Washington Post | The Washington Post | 2026-12-14 | https://www.washingtonpost.com/world/2026/12/14/raoni-metuktire-indigenous-leader-who-campaigned-save-amazon-dies/ |
+| Sherrod Brown sworn in as Ohio senator in early return to Congress - CBS News | CBS News | 2026-12-15 | https://www.cbsnews.com/news/sherrod-brown-sworn-in-ohio-senator/ |
+| Messi sends 'big hug and thank you' after winning 3rd straight MVP award - ESPN | ESPN | 2026-12-15 | https://www.espn.com/soccer/story/_/id/50783420/inter-miami-lionel-messi-mls-mvp |
+| Hotter-than-expected wholesale inflation keeps Fed rate hike in play for January - Yahoo Finance | Yahoo Entertainment | 2026-12-15 | https://finance.yahoo.com/economy/policy/article/ppi-hotter-than-expected-wholesale-inflation-keeps-fed-rate-hike-in-play-for-january-152942880.html |
+| PFT’s Week 15 2026 NFL power rankings - NBC Sports | NBCSports.com | 2026-12-15 | https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/pfts-week-15-2026-nfl-power-rankings |
 
 ## ⚾ LA Dodgers
 
@@ -31,7 +31,7 @@
 
 ## 📋 Report Metadata
 
-**Generated:** 2026-12-16T01:53:43Z UTC
+**Generated:** 2026-12-16T16:41:12Z UTC
 
 | Source | Status |
 |---|---|
